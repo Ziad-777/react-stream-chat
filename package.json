@@ -1,0 +1,34 @@
+{
+  "name": "react-stream-chat",
+  "version": "0.1.0",
+  "description": "The simplest way to stream LLM responses into your React app",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["react", "llm", "streaming", "ai", "chatgpt", "anthropic", "openai", "hook"],
+  "author": "Ziad-777",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ziad-777/react-stream-chat.git"
+  },
+  "homepage": "https://github.com/Ziad-777/react-stream-chat#readme",
+  "bugs": {
+    "url": "https://github.com/Ziad-777/react-stream-chat/issues"
+  }
+}
